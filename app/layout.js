@@ -18,6 +18,19 @@ export const metadata = {
   title: 'RACO | Refacciones y equipo para tu moto',
   description:
     'Tienda en línea de refacciones, llantas, frenos, aceites, cascos y motos. Calidad de marcas líderes con envío a todo el país.',
+  manifest: '/site.webmanifest',
+  appleWebApp: { title: 'RACO' },
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
+};
+
+export const viewport = {
+  themeColor: '#2b368c',
 };
 
 export default function RootLayout({ children }) {

@@ -12,6 +12,8 @@ import { useStore } from '@/components/store-provider';
 import { CATEGORIES } from '@/lib/products';
 import { cn } from '@/lib/utils';
 import Logo from '@/components/logo';
+import WhatsAppButton from '@/components/whatsapp-button';
+import { RACO_WHATSAPP_DISPLAY } from '@/lib/whatsapp';
 
 function CountBadge({ count }) {
   if (!count) return null;
@@ -43,7 +45,9 @@ export default function SiteHeader() {
         <div className="container flex h-9 items-center justify-between text-xs">
           <span className="flex items-center gap-2"><Truck className="h-3.5 w-3.5 text-secondary" /> Envío gratis en compras mayores a $1,500</span>
           <span className="flex items-center gap-4">
-            <a href="https://wa.me/5214444217934" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 transition hover:text-secondary"><Phone className="h-3.5 w-3.5 text-secondary" /> +52 444 421 7934</a>
+            <WhatsAppButton className="flex items-center gap-1.5 transition hover:text-secondary">
+              <Phone className="h-3.5 w-3.5 text-secondary" /> {RACO_WHATSAPP_DISPLAY}
+            </WhatsAppButton>
             <span className="text-primary-foreground/60">|</span>
             <span>Garantía en todas las refacciones</span>
           </span>
